@@ -7,6 +7,12 @@
 </ul>
 
 ## 搭建zookeeper集群
-![blockchain](https://ss0.bdstatic.com/70cFvHSh_Q1YnxGkpoWK1HF6hhy/it/
-u=702257389,1274025419&fm=27&gp=0.jpg "区块链")
-
+1. 准备两台或两台以上的服务器
+*master 127.0.0.1*
+*slaver 0.0.0.0*
+2. 下载zookeeper并解压到当前目录下
+[zookeeper.tar.gz](http://zookeeper.apache.org/releases.html)
+*详细命令如下(当前使用版本3.4.5):*
+*下载: wget http://zookeeper.apache.org/releases.html*
+*解压: tar -zxvf zookeeper-3.4.5.tar.gz*
+*重命名: mv zookeeper-3.4.5.tar.gz zk3.4.5*
