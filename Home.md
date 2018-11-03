@@ -25,3 +25,10 @@
 <li>mkdir cluster/data</li>
 <li>cp conf/zoo.cfg cluster/</li>
 </ul>
+<h4>设置zoo.cfg的内容如下:</h4>
+<span>initLimit=10   - 对于节点最初连接到主节点的超时时间</span>
+<span>syncLimit=5   - 主节点和从节点同步操作时的超时时间</span>
+<span>dataDir=/opt/zk/cluster/data   - 用于配置内存数据库保目录</span>
+<span>clientPort=2181   - 客户端连接的端口号</span>
+<span>server.0=master:2888:3888</span>
+<span>server.1=slave:2888:3888</span>
