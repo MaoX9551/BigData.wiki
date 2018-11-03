@@ -13,7 +13,7 @@
 <p>vi /opt/hadoop2.9.0/etc/hadoop/yarn-env.sh</p>
 <p>export JAVA_HOME=/opt/jdk1.8.0</p>
 <p>source /opt/hadoop/etc/hadoop/yarn-env.sh</p>
-6. 编辑主要的配置文件[hadoop主要配置文件][https://github.com/jiangme/BigData/wiki/hadoop%E9%9B%86%E7%BE%A4%E6%90%AD%E5%BB%BA/_edit]
+6. 编辑主要的配置文件[hadoop主要配置文件](https://github.com/jiangme/BigData/wiki/hadoop%E9%9B%86%E7%BE%A4%E6%90%AD%E5%BB%BA/_edit)
 <p>core-site.xml、
 hdfs-site.xml、
 yarn-site.xml、
