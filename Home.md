@@ -11,8 +11,9 @@
 *master 127.0.0.1*
 *slaver 0.0.0.0*
 2. 下载zookeeper并解压到当前目录下
-[zookeeper.tar.gz](http://zookeeper.apache.org/releases.html)
-*详细命令如下(当前使用版本3.4.5):*
-*下载: wget http://zookeeper.apache.org/releases.html*
-*解压: tar -zxvf zookeeper-3.4.5.tar.gz*
-*重命名: mv zookeeper-3.4.5.tar.gz zk3.4.5*
+<dl>
+<dd>详细命令如下(当前使用版本3.4.10):</dd>
+<dd>下载: wget http://mirror.bit.edu.cn/apache/zookeeper/zookeeper-3.4.10/zookeeper-3.4.10.tar.gz</dd>
+<dd>解压: tar -zxvf zookeeper-3.4.10.tar.gz</dd>
+<dd>重命名: mv zookeeper-3.4.10.tar.gz zk3.4.10</dd>
+</dl>
