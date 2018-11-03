@@ -1,6 +1,6 @@
 ## 1. 下载hadoop的jar
 <p>sudo wget http://mirrors.tuna.tsinghua.edu.cn/apache/hadoop/common/hadoop-2.9.0/hadoop-2.9.0.tar.gz</p>
-##2. 解压jar并进入加压后的hadoop目录
+## 2. 解压jar并进入加压后的hadoop目录
 <p>sudo tar -zxvf hadoop-2.9.0.tar.gz</p>
 <p>cd hadoop2.9.0</p>
 ## 3. 在当前目录下创建tmp data name, 用于存放Hadoop执行的数据文件等等
