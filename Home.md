@@ -26,9 +26,19 @@
 <li>cp conf/zoo.cfg cluster/</li>
 </ul>
 <h4>设置zoo.cfg的内容如下:</h4>
-<span>initLimit=10   - 对于节点最初连接到主节点的超时时间</span>
-<span>syncLimit=5   - 主节点和从节点同步操作时的超时时间</span>
-<span>dataDir=/opt/zk/cluster/data   - 用于配置内存数据库保目录</span>
-<span>clientPort=2181   - 客户端连接的端口号</span>
-<span>server.0=master:2888:3888</span>
-<span>server.1=slave:2888:3888</span>
+<p>initLimit=10   - 对于节点最初连接到主节点的超时时间</p>
+<p>syncLimit=5   - 主节点和从节点同步操作时的超时时间</p>
+<p>dataDir=/opt/zk/cluster/data   - 用于配置内存数据库保目录</p>
+<p>clientPort=2181   - 客户端连接的端口号</p>
+<p>server.0=master:2888:3888</p>
+<p>server.1=slave:2888:3888</p>
+4. 将zk3.4.10文件发送到远程服务器slave中
+<p>scp -r /opt/zk3.4.10 root@slave:/opt</p>
+5. 在创建的文件夹data下创建当前zk节点对象的编号， 对应server.编号， 如 maser 0,slave 1
+<p>echo 0 > /opt/zk3.4.10/cluster/data/myid</p>
+在slave服务器上也要执行一下<p>echo 1 > /opt/zk3.4.10/cluster/data/myid</p>
+6. 启动zookeeper
+<p>master: /opt/zk/bin/zkServer.sh restart /opt/zk/cluster/zoo.cfg</p>
+<p>slave: /opt/zk/bin/zkServer.sh restart /opt/zk/cluster/zoo.cfg</p>
+8. 检测集群是否搭建成功
+/opt/zk/bin/zkServer.sh status /opt/zk/cluster/zoo.cfg
